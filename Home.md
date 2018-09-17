@@ -5,6 +5,6 @@ Mail-notes gets timely information about the users meeting and stores them in a 
 
 * [MVP List](https://github.com/Meenakshi-Anand/Mail-notes/wiki/MVP-List)
 * [Component Hierarchy with Wireframes](https://github.com/Meenakshi-Anand/Camp-around/wiki/Component-Hierarchy-with-Wireframes)
-* [Sample State](https://github.com/Meenakshi-Anand/Camp-around/wiki/Sample-State)
+* [Sample State](https://github.com/Meenakshi-Anand/Mail-notes/wiki/Sample-State)
 * [Routes](https://github.com/Meenakshi-Anand/Camp-around/wiki/Routes)
 * [Schema](https://github.com/Meenakshi-Anand/Camp-around/wiki/Schema)
