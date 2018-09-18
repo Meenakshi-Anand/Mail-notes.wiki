@@ -7,4 +7,4 @@ Mail-notes gets timely information about the users meeting and stores them in a 
 * [Component Hierarchy with Wireframes](https://github.com/Meenakshi-Anand/Camp-around/wiki/Component-Hierarchy-with-Wireframes)
 * [Sample State](https://github.com/Meenakshi-Anand/Mail-notes/wiki/Sample-State)
 * [Routes](https://github.com/Meenakshi-Anand/Mail-notes/wiki/Routes)
-* [Schema](https://github.com/Meenakshi-Anand/Camp-around/wiki/Schema)
+* [Schema](https://github.com/Meenakshi-Anand/Mail-notes/wiki/Schema)
